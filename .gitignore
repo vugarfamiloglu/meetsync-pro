@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+client/node_modules/
+
+# build output (rebuilt with `npm run build`)
+client/dist/
+
+# local data, db and outbox
+data/
+
+# env & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# misc
+.DS_Store
+Thumbs.db
+.playwright-mcp/

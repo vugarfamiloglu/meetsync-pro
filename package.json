@@ -1,0 +1,20 @@
+{
+  "name": "meetsync-pro",
+  "version": "1.0.0",
+  "description": "Meeting scheduler with calendar integration, conflict detection and reminders",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "remind": "node server/reminders.js",
+    "build": "cd client && npm install && npm run build",
+    "setup": "npm install && npm run build && npm run seed"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
